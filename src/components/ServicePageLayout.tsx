@@ -202,7 +202,7 @@ export default function ServicePageLayout({
           <div className="mb-16 md:mb-24 max-w-3xl">
             <div className="flex items-center gap-4 mb-8">
               <div className="w-16 h-[1px] bg-[#dff140]" />
-              <span className="font-['Lato'] text-[0.7rem] text-white/40 uppercase tracking-[0.3em]">
+              <span className="font-['Lato'] text-[0.7rem] text-white/60 uppercase tracking-[0.3em]">
                 Our Approach
               </span>
             </div>
@@ -304,7 +304,7 @@ export default function ServicePageLayout({
               <h2 className="heading-section text-white" style={{ marginBottom: '40px' }}>
                 Our
                 <br />
-                <span className="text-white/30">Services</span>
+                <span className="text-white/40">Services</span>
               </h2>
             </div>
             <div className="lg:col-span-5 flex items-end">

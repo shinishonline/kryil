@@ -674,7 +674,7 @@ export default function NextDOOH() {
           <div className={`mb-20 transition-all duration-700 ${capabilitiesVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-[1px] bg-white/20" />
-              <span className="font-['Lato'] text-[0.7rem] text-white/40 uppercase tracking-[0.3em]">
+              <span className="font-['Lato'] text-[0.7rem] text-white/60 uppercase tracking-[0.3em]">
                 Platform Capabilities
               </span>
             </div>
@@ -746,14 +746,14 @@ export default function NextDOOH() {
           <div className="mb-24 text-center">
             <div className="inline-flex items-center gap-4 mb-6">
               <div className="w-12 h-[2px] bg-black" />
-              <span className="font-['Lato'] text-[0.7rem] text-black/50 uppercase tracking-[0.3em] font-bold">
+              <span className="font-['Lato'] text-[0.7rem] text-black/70 uppercase tracking-[0.3em] font-bold">
                 How It Works
               </span>
               <div className="w-12 h-[2px] bg-black" />
             </div>
             <h2 className="heading-display text-black">
               Live in minutes.
-              <span className="block text-black/30">Not days.</span>
+              <span className="block text-black/50">Not days.</span>
             </h2>
           </div>
 

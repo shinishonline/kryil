@@ -94,7 +94,7 @@ export default function ServicesGrid() {
               }`}
             >
               <div className="w-3 h-3 bg-[#17beb0] transition-colors duration-300" />
-              <span className="font-['Lato'] text-[0.7rem] text-white/40 uppercase tracking-[0.3em]">
+              <span className="font-['Lato'] text-[0.7rem] text-white/60 uppercase tracking-[0.3em]">
                 Services
               </span>
             </div>
@@ -105,7 +105,7 @@ export default function ServicesGrid() {
             >
               What we
               {" "}<br />
-              {" "}<span className="text-white/20">do best</span>
+              {" "}<span className="text-white/40">do best</span>
             </h2>
           </div>
 

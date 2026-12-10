@@ -168,7 +168,7 @@ export default function About() {
                 }`}
               >
                 <div className="w-3 h-3 bg-[#dff140]" />
-                <span className="font-['Lato'] text-[0.7rem] text-white/40 uppercase tracking-[0.3em]">
+                <span className="font-['Lato'] text-[0.7rem] text-white/60 uppercase tracking-[0.3em]">
                   About Us
                 </span>
               </div>
@@ -183,7 +183,7 @@ export default function About() {
                 {" "}<br />
                 {" "}<span className="text-[#dff140]">For Your</span>
                 {" "}<br />
-                {" "}<span className="text-white/20">Growth</span>
+                {" "}<span className="text-white/40">Growth</span>
               </h2>
             </div>
 

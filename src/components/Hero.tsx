@@ -508,7 +508,7 @@ export default function Hero() {
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="relative">
               {slides.map((s, index) => (
-                  <div key={s.id} className={`transition-all duration-700 ${index === currentSlide ? 'opacity-100' : 'opacity-0 absolute top-0 left-0 w-full'}`}>
+                  <div key={s.id} aria-hidden={index !== currentSlide} inert={index !== currentSlide} className={`transition-all duration-700 ${index === currentSlide ? 'opacity-100' : 'opacity-0 absolute top-0 left-0 w-full pointer-events-none'}`}>
                       <div className={`inline-flex items-center gap-3 mb-8 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
                         <div className="flex items-center gap-2 px-4 py-2 bg-[#dff140]/10 border border-[#dff140]/20 backdrop-blur-sm">
                           <span className="w-2 h-2 bg-[#dff140] rounded-full animate-pulse" />

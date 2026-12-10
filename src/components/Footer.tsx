@@ -23,7 +23,7 @@ export default function Footer() {
                 className="h-14 w-auto transition-all duration-300 group-hover:brightness-125"
               />
             </Link>
-            <p className="text-white/40 text-sm leading-relaxed mb-8">
+            <p className="text-white/60 text-sm leading-relaxed mb-8">
               Production AI systems and data platforms, deployed inside your own infrastructure. Bangalore, India.
             </p>
 
@@ -51,12 +51,12 @@ export default function Footer() {
               <h2 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
                 Company
               </h2>
-              <ul className="space-y-4">
-                <li><Link to="/" className="text-sm text-white/50 hover:text-white transition-colors">Home</Link></li>
-                <li><Link to="/#about" className="text-sm text-white/50 hover:text-white transition-colors">About Us</Link></li>
-                                <li><Link to="/careers" className="text-sm text-white/50 hover:text-white transition-colors">Careers</Link></li>
-                <li><Link to="/defense" className="text-sm text-white/50 hover:text-white transition-colors">Defense</Link></li>
-                <li><Link to="/#contact" className="text-sm text-white/50 hover:text-white transition-colors">Contact</Link></li>
+              <ul style={{ display: "flex", flexDirection: "column", gap: 4 }}>
+                <li><Link to="/" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Home</Link></li>
+                <li><Link to="/#about" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>About Us</Link></li>
+                                <li><Link to="/careers" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Careers</Link></li>
+                <li><Link to="/defense" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Defense</Link></li>
+                <li><Link to="/#contact" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Contact</Link></li>
               </ul>
             </div>
 
@@ -65,13 +65,13 @@ export default function Footer() {
               <h2 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
                 Services
               </h2>
-              <ul className="space-y-4">
-                <li><Link to="/services/enterprise-solutions" className="text-sm text-white/50 hover:text-white transition-colors">Enterprise App Dev</Link></li>
-                <li><Link to="/services/professional-services" className="text-sm text-white/50 hover:text-white transition-colors">Professional Services</Link></li>
-                <li><Link to="/services/aimlservices" className="text-sm text-white/50 hover:text-white transition-colors">Artificial Intelligence</Link></li>
-                <li><Link to="/services/cybersecurity" className="text-sm text-white/50 hover:text-white transition-colors">Security Engineering</Link></li>
-                <li><Link to="/services/automation" className="text-sm text-white/50 hover:text-white transition-colors">Infra & Automation</Link></li>
-                <li><Link to="/services/database" className="text-sm text-white/50 hover:text-white transition-colors">Database Services</Link></li>
+              <ul style={{ display: "flex", flexDirection: "column", gap: 4 }}>
+                <li><Link to="/services/enterprise-solutions" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Enterprise App Dev</Link></li>
+                <li><Link to="/services/professional-services" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Professional Services</Link></li>
+                <li><Link to="/services/aimlservices" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Artificial Intelligence</Link></li>
+                <li><Link to="/services/cybersecurity" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Security Engineering</Link></li>
+                <li><Link to="/services/automation" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Infra & Automation</Link></li>
+                <li><Link to="/services/database" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Database Services</Link></li>
               </ul>
             </div>
 
@@ -80,9 +80,9 @@ export default function Footer() {
               <h2 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
                 Resources
               </h2>
-              <ul className="space-y-4">
-                <li><Link to="/blog" className="text-sm text-white/50 hover:text-white transition-colors">Blog</Link></li>
-                <li><Link to="/news" className="text-sm text-white/50 hover:text-white transition-colors">Newsroom</Link></li>
+              <ul style={{ display: "flex", flexDirection: "column", gap: 4 }}>
+                <li><Link to="/blog" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Blog</Link></li>
+                <li><Link to="/news" className="inline-block text-sm text-white/60 hover:text-white transition-colors" style={{ padding: "4px 0" }}>Newsroom</Link></li>
               </ul>
             </div>
 
@@ -91,9 +91,9 @@ export default function Footer() {
               <h2 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
                 Contact
               </h2>
-              <ul className="space-y-4">
+              <ul style={{ display: "flex", flexDirection: "column", gap: 4 }}>
                 <li>
-                  <a href="mailto:info@kryil.com" className="text-sm text-white/50 hover:text-white transition-colors flex items-center gap-2">
+                  <a href="mailto:info@kryil.com" className="text-sm text-white/60 hover:text-white transition-colors flex items-center gap-2" style={{ padding: "4px 0" }}>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
                       <path d="M22 6l-10 7L2 6"/>
@@ -102,14 +102,14 @@ export default function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href="tel:+918089090365" className="text-sm text-white/50 hover:text-white transition-colors flex items-center gap-2">
+                  <a href="tel:+918089090365" className="text-sm text-white/60 hover:text-white transition-colors flex items-center gap-2" style={{ padding: "4px 0" }}>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
                     </svg>
                     +91-8089090365
                   </a>
                 </li>
-                <li className="text-sm text-white/40 pt-2">
+                <li className="text-sm text-white/60 pt-2">
                   <p>Bangalore, Karnataka</p>
                   <p>India</p>
                 </li>
@@ -125,22 +125,22 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6" style={{ paddingTop: '5px', paddingBottom: '5px' }}>
 
           {/* Copyright */}
-          <p className="text-xs text-white/30" style={{ paddingLeft: '40px' }}>
+          <p className="text-xs text-white/60" style={{ paddingLeft: '40px' }}>
             © {new Date().getFullYear()} Kryil Infotech Private Limited. All rights reserved.
           </p>
 
           {/* Legal Links */}
           <div className="flex flex-wrap justify-center gap-6">
-            <Link to="/privacy-policy" className="text-xs text-white/30 hover:text-white/60 transition-colors">
+            <Link to="/privacy-policy" className="inline-block text-xs text-white/60 hover:text-white transition-colors" style={{ padding: "6px 0" }}>
               Privacy Policy
             </Link>
-            <Link to="/terms-of-use" className="text-xs text-white/30 hover:text-white/60 transition-colors">
+            <Link to="/terms-of-use" className="inline-block text-xs text-white/60 hover:text-white transition-colors" style={{ padding: "6px 0" }}>
               Terms of Use
             </Link>
-            <Link to="/anti-slavery-policy" className="text-xs text-white/30 hover:text-white/60 transition-colors">
+            <Link to="/anti-slavery-policy" className="inline-block text-xs text-white/60 hover:text-white transition-colors" style={{ padding: "6px 0" }}>
               Anti-Slavery Policy
             </Link>
-            <Link to="/carbon-reduction-plan" className="text-xs text-white/30 hover:text-white/60 transition-colors">
+            <Link to="/carbon-reduction-plan" className="inline-block text-xs text-white/60 hover:text-white transition-colors" style={{ padding: "6px 0" }}>
               Carbon Reduction
             </Link>
           </div>

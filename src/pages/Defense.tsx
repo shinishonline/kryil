@@ -262,7 +262,7 @@ export default function Defense() {
                 GRADE
               </span>
               <br />
-              <span className="text-white/30">DRONES</span>
+              <span className="text-white/40">DRONES</span>
             </h1>
 
             {/* Description */}
@@ -357,7 +357,7 @@ export default function Defense() {
                         <div className="font-['Lato'] text-[1.5rem] md:text-[2rem] font-bold text-white">
                           {value}
                         </div>
-                        <div className="font-['Lato'] text-[0.7rem] text-white/40 uppercase tracking-[0.15em] mt-1">
+                        <div className="font-['Lato'] text-[0.7rem] text-white/60 uppercase tracking-[0.15em] mt-1">
                           {key}
                         </div>
                       </div>
@@ -403,14 +403,14 @@ export default function Defense() {
             <div className="lg:col-span-7">
               <div className="flex items-center gap-4 mb-8">
                 <div className="w-16 h-[1px] bg-[#dff140]" />
-                <span className="font-['Lato'] text-[0.7rem] text-white/40 uppercase tracking-[0.3em]">
+                <span className="font-['Lato'] text-[0.7rem] text-white/60 uppercase tracking-[0.3em]">
                   Technology
                 </span>
               </div>
               <h2 className="heading-section text-white">
                 Core
                 <br />
-                <span className="text-white/30">Capabilities</span>
+                <span className="text-white/40">Capabilities</span>
               </h2>
             </div>
             <div className="lg:col-span-5 flex items-center">
