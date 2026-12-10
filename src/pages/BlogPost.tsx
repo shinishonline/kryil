@@ -12,7 +12,7 @@ const SERVICE_FOR_CATEGORY: Record<string, { href: string; label: string; blurb:
   Data: {
     href: '/services/database',
     label: 'Data engineering & database services',
-    blurb: 'Pipelines, warehouse modelling, quality and lineage — the layer production AI depends on.',
+    blurb: 'Pipelines, warehouse modelling, quality and lineage: the layer production AI depends on.',
   },
   Engineering: {
     href: '/services/enterprise-solutions',

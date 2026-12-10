@@ -7,7 +7,7 @@ const brandColors = [
   {
     name: 'Kryil Blue',
     hex: '#17beb0',
-    role: 'Primary accent — the mark, the dot on the "i", interactive states.',
+    role: 'Primary accent: the mark, the dot on the "i", interactive states.',
   },
   {
     name: 'Kryil Gray',
@@ -19,7 +19,7 @@ const brandColors = [
 const changes = [
   {
     title: 'The mark',
-    body: 'The enclosing circle becomes a rounded square — a frame with structure rather than an orbit. The K is redrawn as a single continuous path, opening the form up instead of containing it.',
+    body: 'The enclosing circle becomes a rounded square: a frame with structure rather than an orbit. The K is redrawn as a single continuous path, opening the form up instead of containing it.',
   },
   {
     title: 'The palette',
@@ -27,7 +27,7 @@ const changes = [
   },
   {
     title: 'The wordmark',
-    body: 'KRYIL is set in a wider, flatter cut with more even spacing. The "i" carries a detached square dot in blue — a small fixed point that ties the wordmark back to the mark.',
+    body: 'KRYIL is set in a wider, flatter cut with more even spacing. The "i" carries a detached square dot in blue: a small fixed point that ties the wordmark back to the mark.',
   },
   {
     title: 'The system',
@@ -36,12 +36,12 @@ const changes = [
 ];
 
 const downloads = [
-  { label: 'Full logo — colour (SVG)', href: '/brand/Kryil-Logo-Full-Color.svg' },
-  { label: 'Full logo — colour on black (SVG)', href: '/brand/Kryil-Logo-Full-Color-on-Black.svg' },
-  { label: 'Icon — colour (SVG)', href: '/brand/Kryil-Icon-Color.svg' },
-  { label: 'Full logo — colour (PNG)', href: '/brand/Kryil-Logo-Full-Color.png' },
-  { label: 'Full logo — white (PNG)', href: '/brand/Kryil-Logo-Full-White.png' },
-  { label: 'Full logo — black (PNG)', href: '/brand/Kryil-Logo-Full-Black.png' },
+  { label: 'Full logo: colour (SVG)', href: '/brand/Kryil-Logo-Full-Color.svg' },
+  { label: 'Full logo: colour on black (SVG)', href: '/brand/Kryil-Logo-Full-Color-on-Black.svg' },
+  { label: 'Icon: colour (SVG)', href: '/brand/Kryil-Icon-Color.svg' },
+  { label: 'Full logo: colour (PNG)', href: '/brand/Kryil-Logo-Full-Color.png' },
+  { label: 'Full logo: white (PNG)', href: '/brand/Kryil-Logo-Full-White.png' },
+  { label: 'Full logo: black (PNG)', href: '/brand/Kryil-Logo-Full-Black.png' },
 ];
 
 export default function BrandRefresh() {
@@ -75,13 +75,13 @@ export default function BrandRefresh() {
             <div className="grid sm:grid-cols-2 gap-4 max-w-2xl">
               <div className="bg-white/5 border border-white/10 rounded-lg" style={{ padding: '28px' }}>
                 <p className="text-white/40 text-xs uppercase tracking-wider mb-2">
-                  Previous logo — last date of use
+                  Previous logo: last date of use
                 </p>
                 <p className="text-white text-xl font-semibold">{OLD_LOGO_LAST_DATE}</p>
               </div>
               <div className="bg-[#dff140]/10 border border-[#dff140]/30 rounded-lg" style={{ padding: '28px' }}>
                 <p className="text-[#dff140]/70 text-xs uppercase tracking-wider mb-2">
-                  New logo — effective from
+                  New logo: effective from
                 </p>
                 <p className="text-[#dff140] text-xl font-semibold">{NEW_LOGO_EFFECTIVE_DATE}</p>
               </div>
@@ -199,7 +199,7 @@ export default function BrandRefresh() {
           </h2>
           <div className="h-px w-16 bg-[#dff140] mb-6" />
           <p className="text-white/50 text-sm leading-relaxed max-w-2xl mb-10">
-            Prefer the SVG files wherever the medium allows — they stay sharp at every size. Do not
+            Prefer the SVG files wherever the medium allows: they stay sharp at every size. Do not
             recolour, stretch, rotate, add effects to, or rebuild the mark; use these files as
             supplied.
           </p>

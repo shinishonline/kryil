@@ -9,7 +9,7 @@ export default function Cybersecurity() {
     <ServicePageLayout
       title="Security Engineering"
       subtitle="Built In, Not Bolted On"
-      description="Security is part of how we build, not a separate invoice. Every system we deliver is threat-modelled at design time, scanned in CI, and access-controlled by default. We also review systems you already run — including the AI ones, where the risks are newest and least understood."
+      description="Security is part of how we build, not a separate invoice. Every system we deliver is threat-modelled at design time, scanned in CI, and access-controlled by default. We also review systems you already run, including the AI ones, where the risks are newest and least understood."
       image="https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=1400&auto=format&fit=crop"
       galleryImages={[
         '/group1.jpg',

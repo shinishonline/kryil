@@ -5,7 +5,7 @@ const capabilities = [
   {
     number: '01',
     title: 'Device Fleet Management',
-    description: 'Register and operate unlimited Android displays from a single dashboard. Portrait, landscape, 4K — any orientation, any resolution, any location.',
+    description: 'Register and operate unlimited Android displays from a single dashboard. Portrait, landscape, 4K: any orientation, any resolution, any location.',
   },
   {
     number: '02',
@@ -15,7 +15,7 @@ const capabilities = [
   {
     number: '03',
     title: 'Multi-Zone Layouts',
-    description: 'Divide any screen into vertical zones. Run a live exchange-rate ticker beside a product video wall — simultaneously, in perfect sync.',
+    description: 'Divide any screen into vertical zones. Run a live exchange-rate ticker beside a product video wall: simultaneously, in perfect sync.',
   },
   {
     number: '04',
@@ -25,12 +25,12 @@ const capabilities = [
   {
     number: '05',
     title: 'Web App Integration',
-    description: 'Embed any URL into a zone. Live dashboards, restaurant menus, weather widgets, news tickers — if it runs in a browser, it runs on your screen.',
+    description: 'Embed any URL into a zone. Live dashboards, restaurant menus, weather widgets, news tickers: if it runs in a browser, it runs on your screen.',
   },
   {
     number: '06',
     title: 'Remote Device Control',
-    description: 'Reboot devices, schedule power on/off windows, and push firmware updates — all without physical access. Full kiosk-mode lockdown supported.',
+    description: 'Reboot devices, schedule power on/off windows, and push firmware updates: all without physical access. Full kiosk-mode lockdown supported.',
   },
   {
     number: '07',
@@ -59,7 +59,7 @@ const workflowSteps = [
   {
     step: '03',
     title: 'Pair Your Screen',
-    description: 'Install the NextDOOH app on any Android TV or display. Scan the QR code once — the device pairs and starts playing instantly.',
+    description: 'Install the NextDOOH app on any Android TV or display. Scan the QR code once: the device pairs and starts playing instantly.',
   },
   {
     step: '04',
@@ -120,7 +120,7 @@ const faqData = [
 const useCases = [
   {
     title: 'Restaurants & Cafés',
-    description: 'Digital menu boards that change by time of day. Breakfast, lunch, dinner — automated.',
+    description: 'Digital menu boards that change by time of day. Breakfast, lunch, dinner: automated.',
     icon: (
       <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
         <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 002-2V2M7 2v20M21 15V2v0a5 5 0 00-5 5v6c0 1.1.9 2 2 2h3zm0 0v7" strokeLinecap="round" strokeLinejoin="round"/>
@@ -129,7 +129,7 @@ const useCases = [
   },
   {
     title: 'Retail Stores',
-    description: 'Promotional displays, product launches, and seasonal offers across every branch — pushed instantly.',
+    description: 'Promotional displays, product launches, and seasonal offers across every branch: pushed instantly.',
     icon: (
       <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
         <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0" strokeLinecap="round" strokeLinejoin="round"/>
@@ -557,7 +557,7 @@ export default function NextDOOH() {
               <h1 className="element-fade-in" style={{ animationDelay: '0.2s' }}>
                 <img
                   src="/nextdooh-logo-white.png"
-                  alt="NextDOOH — Outdoor Media, Reinvented"
+                  alt="NextDOOH: Outdoor Media, Reinvented"
                   className="animate-float w-full max-w-[640px] h-auto drop-shadow-[0_0_40px_rgba(255,255,255,0.25)]"
                 />
               </h1>

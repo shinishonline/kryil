@@ -323,7 +323,7 @@ export default function PrivacyPolicy() {
                 <p className="text-white/70 font-['Lato'] leading-relaxed mb-5">
                   Kryil Infotech Private Limited processes digital personal data in accordance with India's
                   Digital Personal Data Protection Act, 2023 ("DPDP Act") and the rules made under it. For the
-                  personal data you share with us — for example through our contact or job application forms —
+                  personal data you share with us: for example through our contact or job application forms,
                   we act as a Data Fiduciary within the meaning of the DPDP Act.
                 </p>
                 <h3 className="font-['Lato'] text-lg font-semibold text-white mb-4">Lawful processing and consent</h3>

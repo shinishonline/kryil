@@ -379,7 +379,7 @@ const sections: Section[] = [
           Act, 2023, only for administering that programme, and is erased once that purpose is served.
           Questions or grievances go to our Grievance Officer at{' '}
           <a href="mailto:grievance@kryil.com" className="text-[#dff140] hover:underline">grievance@kryil.com</a>{' '}
-          &mdash; see our{' '}
+          see our{' '}
           <Link to="/privacy-policy" className="text-[#dff140] hover:underline">Privacy Policy</Link>.
         </p>
       </div>

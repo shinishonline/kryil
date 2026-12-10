@@ -50,7 +50,7 @@ const pageSEO: Record<string, PageSEO> = {
   },
   '/services/enterprise-solutions': {
     title: 'Enterprise Application Development | KRYIL Infotech',
-    description: 'Custom enterprise applications built and run by the team that designs them — API and service architecture, integration with the systems you already run, and the data model underneath. Deployed in your cloud or ours.',
+    description: 'Custom enterprise applications built and run by the team that designs them: API and service architecture, integration with the systems you already run, and the data model underneath. Deployed in your cloud or ours.',
   },
   '/services/professional-services': {
     title: 'Engineering Consulting & Managed Services | KRYIL Infotech',
@@ -75,7 +75,7 @@ const pageSEO: Record<string, PageSEO> = {
     keywords: 'private LLM deployment, on-premise LLM, LLM in VPC, self-hosted LLM India, RAG retrieval system, document extraction, applied AI engineering, DPDP compliant AI',
   },
   '/products/nextdooh': {
-    title: 'NextDOOH — Cloud Digital Signage | KRYIL Infotech',
+    title: 'NextDOOH | Cloud Digital Signage | KRYIL Infotech',
     description: 'NextDOOH is a cloud-based digital signage platform for Android displays. Real-time content sync (<2s), multi-zone layouts, remote device management, and WebSocket-powered control. Manage unlimited screens from anywhere.',
     keywords: 'digital signage software, DOOH platform, digital out of home, Android TV signage, cloud signage, content management system, remote screen control, digital menu boards, retail displays, WebSocket sync, multi-zone layouts, kiosk mode',
     ogImage: 'https://kryil.com/nextdooh-og.png',

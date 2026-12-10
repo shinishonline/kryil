@@ -234,7 +234,7 @@ const sections: Section[] = [
         <p className="text-white/70 leading-relaxed">
           A report may contain personal data about you or others. We process it as a Data Fiduciary
           under India&rsquo;s Digital Personal Data Protection Act, 2023, solely to investigate the
-          concern and to meet our legal obligations &mdash; never for any other purpose.
+          concern and to meet our legal obligations: never for any other purpose.
         </p>
         <ul className="space-y-2 text-white/70">
           <li className="flex items-start gap-3">

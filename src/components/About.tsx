@@ -250,13 +250,13 @@ export default function About() {
                 {/* Base text */}
                 <div>
                   <p className="font-['Lato'] text-[1rem] text-white/25 leading-[1.9]">
-                    We build production AI systems and the data platforms underneath them — deployed
+                    We build production AI systems and the data platforms underneath them: deployed
                     inside our clients' own cloud or on-premise infrastructure, so operational data
                     never has to leave their network.
                   </p>
                   <p className="font-['Lato'] text-[1rem] text-white/25 leading-[1.9] mt-6">
                     We are a young company and we would rather show the work than claim a track record
-                    we do not have. Our own products are the reference — they are live, they are
+                    we do not have. Our own products are the reference: they are live, they are
                     inspectable, and we published how they are built.
                   </p>
                 </div>
@@ -272,13 +272,13 @@ export default function About() {
                   }}
                 >
                   <p className="font-['Lato'] text-[1rem] text-white/70 leading-[1.9]">
-                    We build production AI systems and the data platforms underneath them — deployed
+                    We build production AI systems and the data platforms underneath them: deployed
                     inside our clients' own cloud or on-premise infrastructure, so operational data
                     never has to leave their network.
                   </p>
                   <p className="font-['Lato'] text-[1rem] text-white/70 leading-[1.9] mt-6">
                     We are a young company and we would rather show the work than claim a track record
-                    we do not have. Our own products are the reference — they are live, they are
+                    we do not have. Our own products are the reference: they are live, they are
                     inspectable, and we published how they are built.
                   </p>
                 </div>
