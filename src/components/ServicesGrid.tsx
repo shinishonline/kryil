@@ -104,8 +104,8 @@ export default function ServicesGrid() {
               }`}
             >
               What we
-              <br />
-              <span className="text-white/20">do best</span>
+              {" "}<br />
+              {" "}<span className="text-white/20">do best</span>
             </h2>
           </div>
 
@@ -169,7 +169,7 @@ export default function ServicesGrid() {
                       activeIndex === index ? 'text-[#dff140]' : 'text-white'
                     }`}>
                       {service.title}
-                      <span className={`block font-light transition-colors duration-500 ${
+                      {" "}<span className={`block font-light transition-colors duration-500 ${
                         activeIndex === index ? 'text-[#dff140]/40' : 'text-white/30'
                       }`}>
                         {service.subtitle}

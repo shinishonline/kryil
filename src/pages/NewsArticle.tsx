@@ -148,7 +148,7 @@ export default function NewsArticle() {
         }`}
       >
         <div className="flex items-center gap-4 px-6 py-3 bg-white/80 backdrop-blur-xl border border-black/5 shadow-lg shadow-black/5">
-          <Link to="/news" className="text-black/40 hover:text-black transition-colors">
+          <Link to="/news" className="text-black/40 hover:text-black transition-colors" aria-label="Back to news">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M19 12H5M12 19l-7-7 7-7"/>
             </svg>
@@ -372,6 +372,7 @@ export default function NewsArticle() {
                   </svg>
                 </a>
                 <a
+                  aria-label="Share by email"
                   href={`mailto:?subject=${encodeURIComponent(article.title)}&body=${encodeURIComponent(`Read: https://kryil.com/news/${article.slug}`)}`}
                   className="w-10 h-10 bg-white/5 flex items-center justify-center hover:bg-white text-white/50 hover:text-black transition-all"
                 >

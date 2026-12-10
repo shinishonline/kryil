@@ -305,6 +305,8 @@ export default function Header() {
             {/* Mobile Menu Button */}
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+              aria-expanded={isMenuOpen}
               className={`lg:hidden p-2 ${useLightText ? 'text-white' : 'text-black'}`}
             >
               <div className="w-6 flex flex-col gap-1.5">
@@ -349,9 +351,9 @@ export default function Header() {
                   transition: 'opacity 0.4s ease 0.1s, transform 0.4s ease 0.1s',
                 }}
               >
-                <h3 className="font-['Lato'] text-[0.7rem] font-semibold text-black uppercase tracking-[0.15em] mb-3">
+                <p className="font-['Lato'] text-[0.7rem] font-semibold text-black uppercase tracking-[0.15em] mb-3">
                   Our Services
-                </h3>
+                </p>
                 <p className="font-['Lato'] text-[0.85rem] text-black/50 leading-relaxed mb-6">
                   End-to-end technology solutions that transform businesses and drive growth.
                 </p>
@@ -411,9 +413,9 @@ export default function Header() {
                   transition: 'opacity 0.4s ease 0.15s, transform 0.4s ease 0.15s',
                 }}
               >
-                <h4 className="font-['Lato'] text-[0.7rem] font-semibold text-black uppercase tracking-[0.15em] mb-3">
+                <p className="font-['Lato'] text-[0.7rem] font-semibold text-black uppercase tracking-[0.15em] mb-3">
                   Industries We Serve
-                </h4>
+                </p>
                 <ul className="space-y-2 mb-6">
                   {['Manufacturing', 'Healthcare', 'Logistics', 'Financial Services', 'Professional Services'].map((industry) => (
                     <li key={industry} className="flex items-center gap-2">
@@ -424,9 +426,9 @@ export default function Header() {
                 </ul>
 
                 <div className="pt-4 border-t border-black/5">
-                  <h4 className="font-['Lato'] text-[0.7rem] font-semibold text-black uppercase tracking-[0.15em] mb-2">
+                  <p className="font-['Lato'] text-[0.7rem] font-semibold text-black uppercase tracking-[0.15em] mb-2">
                     Need Help?
-                  </h4>
+                  </p>
                   <a href="tel:+918089090365" className="flex items-center gap-2 text-black/60 hover:text-black transition-colors">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                       <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
@@ -460,9 +462,9 @@ export default function Header() {
                   transition: 'opacity 0.4s ease 0.1s, transform 0.4s ease 0.1s',
                 }}
               >
-                <h3 className="font-['Lato'] text-[0.7rem] font-semibold text-black uppercase tracking-[0.15em] mb-3">
+                <p className="font-['Lato'] text-[0.7rem] font-semibold text-black uppercase tracking-[0.15em] mb-3">
                   Our Products
-                </h3>
+                </p>
                 <p className="font-['Lato'] text-[0.85rem] text-black/50 leading-relaxed mb-6">
                   Cutting-edge software solutions for aerospace design and analysis.
                 </p>

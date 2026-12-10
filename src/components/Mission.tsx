@@ -150,9 +150,9 @@ export default function Mission() {
               }`}
             >
               Transforming
-              <br />
-              <span className="text-white/20">visionary ideas</span>
-              <br />
+              {" "}<br />
+              {" "}<span className="text-white/20">visionary ideas</span>
+              {" "}<br />
               into <span className="text-[#dff140]">results</span>
             </h2>
           </div>

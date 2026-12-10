@@ -129,7 +129,7 @@ export default function About() {
               }`}
             >
               We Build
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#dff140] to-[#a8c928]">
+              {" "}<span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#dff140] to-[#a8c928]">
                 Digital Excellence
               </span>
             </h2>
@@ -178,12 +178,12 @@ export default function About() {
                 }`}
               >
                 Technology
-                <br />
+                {" "}<br />
                 Partner
-                <br />
-                <span className="text-[#dff140]">For Your</span>
-                <br />
-                <span className="text-white/20">Growth</span>
+                {" "}<br />
+                {" "}<span className="text-[#dff140]">For Your</span>
+                {" "}<br />
+                {" "}<span className="text-white/20">Growth</span>
               </h2>
             </div>
 

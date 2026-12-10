@@ -392,6 +392,7 @@ export default function ChatBot() {
               />
               <button
                 onClick={handleSend}
+                aria-label="Send message"
                 disabled={!input.trim()}
                 style={{ padding: '10px 14px' }} className="bg-[#17beb0] hover:bg-[#1d8ec0] disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
               >

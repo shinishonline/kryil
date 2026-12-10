@@ -207,7 +207,7 @@ export default function BlogPost() {
         }`}
       >
         <div className="flex items-center gap-4 px-6 py-3 bg-white/80 backdrop-blur-xl border border-black/5 shadow-lg shadow-black/5">
-          <Link to="/blog" className="text-black/40 hover:text-black transition-colors">
+          <Link to="/blog" className="text-black/40 hover:text-black transition-colors" aria-label="Back to blog">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M19 12H5M12 19l-7-7 7-7"/>
             </svg>
@@ -481,6 +481,7 @@ export default function BlogPost() {
                   </svg>
                 </a>
                 <a
+                  aria-label="Share by email"
                   href={`mailto:?subject=${encodeURIComponent(post.title)}&body=${encodeURIComponent(`Read: https://kryil.com/blog/${post.slug}`)}`}
                   className="w-10 h-10 bg-white/5 flex items-center justify-center hover:bg-white text-white/50 hover:text-black transition-all"
                 >

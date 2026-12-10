@@ -99,8 +99,8 @@ export default function Contact() {
               }`}
             >
               Let's start a
-              <br />
-              <span className="text-[#17beb0]">conversation</span>
+              {" "}<br />
+              {" "}<span className="text-[#17beb0]">conversation</span>
             </h2>
           </div>
 

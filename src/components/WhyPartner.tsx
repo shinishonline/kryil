@@ -93,8 +93,8 @@ export default function WhyPartner() {
               }`}
             >
               Built on principles
-              <br />
-              <span className="text-[#17beb0]">that drive success</span>
+              {" "}<br />
+              {" "}<span className="text-[#17beb0]">that drive success</span>
             </h2>
           </div>
 

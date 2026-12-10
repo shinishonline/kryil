@@ -48,9 +48,9 @@ export default function Footer() {
 
             {/* Company */}
             <div>
-              <h4 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
+              <h2 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
                 Company
-              </h4>
+              </h2>
               <ul className="space-y-4">
                 <li><Link to="/" className="text-sm text-white/50 hover:text-white transition-colors">Home</Link></li>
                 <li><Link to="/#about" className="text-sm text-white/50 hover:text-white transition-colors">About Us</Link></li>
@@ -62,9 +62,9 @@ export default function Footer() {
 
             {/* Services */}
             <div>
-              <h4 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
+              <h2 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
                 Services
-              </h4>
+              </h2>
               <ul className="space-y-4">
                 <li><Link to="/services/enterprise-solutions" className="text-sm text-white/50 hover:text-white transition-colors">Enterprise App Dev</Link></li>
                 <li><Link to="/services/professional-services" className="text-sm text-white/50 hover:text-white transition-colors">Professional Services</Link></li>
@@ -77,9 +77,9 @@ export default function Footer() {
 
             {/* Resources */}
             <div>
-              <h4 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
+              <h2 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
                 Resources
-              </h4>
+              </h2>
               <ul className="space-y-4">
                 <li><Link to="/blog" className="text-sm text-white/50 hover:text-white transition-colors">Blog</Link></li>
                 <li><Link to="/news" className="text-sm text-white/50 hover:text-white transition-colors">Newsroom</Link></li>
@@ -88,9 +88,9 @@ export default function Footer() {
 
             {/* Contact */}
             <div>
-              <h4 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
+              <h2 className="text-xs uppercase tracking-[0.2em] text-[#dff140] mb-6 font-bold">
                 Contact
-              </h4>
+              </h2>
               <ul className="space-y-4">
                 <li>
                   <a href="mailto:info@kryil.com" className="text-sm text-white/50 hover:text-white transition-colors flex items-center gap-2">

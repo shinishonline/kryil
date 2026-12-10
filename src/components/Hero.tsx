@@ -407,7 +407,7 @@ export default function Hero() {
                         const Heading = index === 0 ? 'h1' : 'h2';
                         return (
                           <Heading className="font-['Lato'] text-[clamp(2.8rem,8vw,6rem)] font-black leading-[0.95] tracking-[-0.03em] text-white mb-8">
-                            <span className="block">{s.title} {s.titleLine2}</span>
+                            <span className="block">{s.title} {s.titleLine2}</span>{" "}
                             <span className="text-[#dff140]">{s.highlight}</span>
                           </Heading>
                         );
