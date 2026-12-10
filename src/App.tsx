@@ -34,7 +34,7 @@ interface PageSEO {
 const pageSEO: Record<string, PageSEO> = {
   '/': {
     title: 'KRYIL Infotech | Applied AI & Data Engineering | Bangalore',
-    description: 'KRYIL Infotech builds production AI systems for Indian enterprises \u2014 deployed inside your own cloud or on your own hardware. Applied AI, data engineering and private LLM deployment from Bangalore.',
+    description: 'KRYIL Infotech builds production AI systems for Indian enterprises: deployed inside your own cloud or on your own hardware. Applied AI, data engineering and private LLM deployment from Bangalore.',
   },
   '/careers': {
     title: 'Careers | Join Our Team | KRYIL Infotech',
@@ -135,7 +135,7 @@ function ScrollToHash() {
     const basePath = location.pathname.split('/').slice(0, 3).join('/');
     const seo = pageSEO[location.pathname] || pageSEO[basePath] || {
       title: 'KRYIL Infotech',
-      description: 'KRYIL Infotech \u2014 applied AI and data engineering for Indian enterprises. Bangalore, India.',
+      description: 'KRYIL Infotech: applied AI and data engineering for Indian enterprises. Bangalore, India.',
     };
 
     // Set document title

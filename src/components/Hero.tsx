@@ -8,7 +8,7 @@ const slides = [
     title: "Production AI.",
     titleLine2: "Your data.",
     highlight: "Your infrastructure.",
-    description: "We build AI systems that run inside your own cloud or on your own hardware \u2014 for enterprises whose operational data cannot leave the building.",
+    description: "We build AI systems that run inside your own cloud or on your own hardware, for enterprises whose operational data cannot leave the building.",
     link: "/services/aimlservices",
     linkText: "Explore AI Systems",
   },
