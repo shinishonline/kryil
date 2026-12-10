@@ -32,9 +32,126 @@ const slides = [
     link: "/products/nextdooh",
     linkText: "See the products",
   },
+  {
+    id: 4,
+    label: "Defense & Aerospace",
+    title: "Powering",
+    titleLine2: "the Future",
+    highlight: "of Defense",
+    description: "Advanced UAV systems, jet propulsion technology, and cutting-edge aerospace solutions for modern defense requirements.",
+    link: "/defense",
+    linkText: "Explore Defense",
+  },
 ];
-
 // Animated Icons for each slide
+const DefenseIcon = () => (
+  <svg viewBox="0 0 200 200" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <style>
+      {`
+        .drone-hover { animation: hover-y 3s ease-in-out infinite; }
+        .prop-fast { animation: spin 0.1s linear infinite; transform-box: fill-box; transform-origin: center; }
+        .prop-counter { animation: spin-rev 0.1s linear infinite; transform-box: fill-box; transform-origin: center; }
+        .blink-light { animation: blink 2s infinite; }
+        
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+        @keyframes spin-rev { 100% { transform: rotate(-360deg); } }
+        @keyframes hover-y {
+          0%, 100% { transform: translateY(0px); }
+          50% { transform: translateY(-8px); }
+        }
+        @keyframes blink {
+          0%, 90%, 100% { opacity: 0.3; }
+          95% { opacity: 1; }
+        }
+      `}
+    </style>
+
+    {/* ================= BACKGROUND GLOW ================= */}
+    {/* No hard-coded black fills here, just soft light */}
+    <defs>
+      <radialGradient id="tech-glow" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0%" stopColor="#dff140" stopOpacity="0.2" />
+        <stop offset="100%" stopColor="#dff140" stopOpacity="0" />
+      </radialGradient>
+    </defs>
+    <circle cx="100" cy="100" r="60" fill="url(#tech-glow)" />
+
+    <g className="drone-hover">
+      
+      {/* ================= STRUCTURAL ARMS ================= */}
+      {/* Thickened arms to look like hardware, not just lines */}
+      <path 
+        d="M60 60 L100 90 L140 60 M60 140 L100 110 L140 140" 
+        stroke="#dff140" 
+        strokeWidth="4" 
+        strokeLinecap="round" 
+        strokeLinejoin="round"
+        fill="none"
+      />
+
+      {/* ================= FUSELAGE (MAIN BODY) ================= */}
+      {/* Elongated body to fill the Top/Bottom gap */}
+      <rect 
+        x="88" y="75" 
+        width="24" height="50" 
+        rx="8" 
+        fill="#dff140" 
+        fillOpacity="0.15" 
+        stroke="#dff140" 
+        strokeWidth="2" 
+      />
+      
+      {/* Internal Tech Detail (The "Brain") */}
+      <rect x="94" y="85" width="12" height="15" rx="2" fill="#dff140" fillOpacity="0.5" />
+      
+      {/* Front LED Sensor (Blinking) */}
+      <circle cx="100" cy="118" r="3" fill="#dff140" className="blink-light" />
+
+      {/* ================= PROPELLERS ================= */}
+      
+      {/* --- TOP LEFT (CW) --- */}
+      <g transform="translate(60, 60)">
+        {/* Motor Mount */}
+        <circle r="5" fill="#dff140" opacity="0.8"/>
+        {/* Blur Disc */}
+        <circle r="18" fill="#dff140" opacity="0.15" />
+        {/* Blade */}
+        <g className="prop-fast">
+          <rect x="-18" y="-2" width="36" height="4" rx="2" fill="#dff140" />
+        </g>
+      </g>
+
+      {/* --- TOP RIGHT (CCW) --- */}
+      <g transform="translate(140, 60)">
+        <circle r="5" fill="#dff140" opacity="0.8"/>
+        <circle r="18" fill="#dff140" opacity="0.15" />
+        <g className="prop-counter">
+          <rect x="-18" y="-2" width="36" height="4" rx="2" fill="#dff140" />
+        </g>
+      </g>
+
+      {/* --- BOTTOM LEFT (CCW) --- */}
+      <g transform="translate(60, 140)">
+        <circle r="5" fill="#dff140" opacity="0.8"/>
+        <circle r="18" fill="#dff140" opacity="0.15" />
+        <g className="prop-counter">
+          <rect x="-18" y="-2" width="36" height="4" rx="2" fill="#dff140" />
+        </g>
+      </g>
+
+      {/* --- BOTTOM RIGHT (CW) --- */}
+      <g transform="translate(140, 140)">
+        <circle r="5" fill="#dff140" opacity="0.8"/>
+        <circle r="18" fill="#dff140" opacity="0.15" />
+        <g className="prop-fast">
+          <rect x="-18" y="-2" width="36" height="4" rx="2" fill="#dff140" />
+        </g>
+      </g>
+
+    </g>
+  </svg>
+);
+
 // Animated icon: synchronised displays (NextDOOH), reuses existing animate-* classes
 const ProductsIcon = () => (
   <svg viewBox="0 0 200 200" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
@@ -446,6 +563,7 @@ export default function Hero() {
                             {index === 0 && <EnterpriseIcon />}
                             {index === 1 && <ProfessionalIcon />}
                             {index === 2 && <ProductsIcon />}
+                            {index === 3 && <DefenseIcon />}
                         </div>
                     ))}
                   </div>
