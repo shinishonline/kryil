@@ -31,11 +31,17 @@
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://www.kryil.com/blog/document-extraction-llm-vs-ocr-rules/">
-    <!-- GitHub Pages cannot send response headers. These two are the only
+    <!-- NOTE: the CSP below is the DEV policy only. At build time
+         scripts/csp-hashes.mjs replaces it in every dist/ file with a
+         per-page policy whose script-src lists a SHA-256 hash of that
+         page's inline scripts instead of 'unsafe-inline'. Editing this
+         line does not change what ships; edit that script.
+
+         GitHub Pages cannot send response headers. These two are the only
          security headers a browser honours from a meta tag; the rest (HSTS,
          X-Frame-Options, X-Content-Type-Options, Permissions-Policy) are
          header-only and wait on public/_headers + Cloudflare. -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://www.google-analytics.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com 'sha256-VjWsKb6a3e5g9bGg4USTfCBmc4ju0sI1N9/QMXpJ8Qo=' 'sha256-Bdtp+H/CCRplMORFPiNXtQ7i9LuscWXjCtLhRpq+gEw=' 'sha256-lezBOPuKIwsW2RCIcqXqfGD7TWloNR2FN3iZirz/Dpw=' 'sha256-yMNN9xF8mahT2blbLShTsDk3BuGjM7odfZnmK9rLAVk=' 'sha256-C0GHxiuRsLy5yovStbgJzZC5I6eMNUZUIYdjkFYwAyY=' 'sha256-LxExBWvUaxNHeRCejerxuOt2r0hddcKav/CEqNdQDhI=' 'sha256-+ZQFA+cA2Yetzv/CK87pULIB/pDQf5QK9bGoJ6MGxYs=' 'sha256-9MAjFnLEpdZAEnb8BIEwXaX5mjb/hSOhIq9yBr99Ngw=' 'sha256-nYDImdRcGd/f3xxLJ/ra0e4lVA6RZy97QJ6PWc7WbR8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://www.google-analytics.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com; manifest-src 'self'; base-uri 'self'; form-action 'self'; frame-src 'none'; object-src 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
 
     <!-- Hreflang for International SEO -->
@@ -321,7 +327,7 @@
     <link rel="preload" href="/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin="">
     <link rel="preload" href="/fonts/lato-700.woff2" as="font" type="font/woff2" crossorigin="">
     <link rel="stylesheet" href="/fonts/fonts.css">
-    <script type="module" crossorigin="" src="/assets/index-cycMm_Y0.js"></script>
+    <script type="module" crossorigin="" src="/assets/index-Cmnsr4_v.js"></script>
     <link rel="stylesheet" crossorigin="" href="/assets/index-B8IlDb2y.css">
   <script type="application/ld+json" data-schema="article">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Document Extraction: LLM, or OCR Plus Rules?","description":"Language models are not automatically the right tool for pulling fields out of invoices and forms. A framework for choosing, and where the hybrid wins.","image":"https://images.unsplash.com/photo-1568667256549-094345857637?q=80&w=1400&auto=format&fit=crop","author":{"@type":"Person","name":"KRYIL Engineering","url":"https://www.kryil.com/about"},"publisher":{"@type":"Organization","name":"KRYIL Infotech","logo":{"@type":"ImageObject","url":"https://www.kryil.com/brand/Kryil-Logo-Full-Color.png"}},"datePublished":"2026-06-12","dateModified":"2026-06-12","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.kryil.com/blog/document-extraction-llm-vs-ocr-rules"},"keywords":"Document AI, OCR, Automation","articleSection":"AI"}</script><script type="application/ld+json" data-schema="breadcrumb">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.kryil.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.kryil.com/blog"},{"@type":"ListItem","position":3,"name":"Document Extraction: LLM, or OCR Plus Rules?","item":"https://www.kryil.com/blog/document-extraction-llm-vs-ocr-rules"}]}</script></head>
   <body>
