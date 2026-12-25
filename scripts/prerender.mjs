@@ -142,6 +142,21 @@ async function main() {
   for (const route of ROUTES) {
     const page = await browser.newPage();
     try {
+      // Block analytics during prerender. Two reasons, both load-bearing:
+      // 1. page.content() captures the DOM *after* scripts run, so the tag
+      //    gtag.js injects at runtime was being baked into every saved page.
+      //    Visitors then loaded gtag.js twice.
+      // 2. Rendering 72 routes fired 72 page_views into the live properties
+      //    on every single deploy, from localhost.
+      // The inline snippet still runs; it just has no network to talk to.
+      await page.setRequestInterception(true);
+      page.on("request", (req) => {
+        if (/googletagmanager\.com|google-analytics\.com|analytics\.google\.com|doubleclick\.net|\/ads\//.test(req.url())) {
+          req.abort().catch(() => {});
+        } else {
+          req.continue().catch(() => {});
+        }
+      });
       await page.goto(`http://localhost:${PORT}${route}`, {
         waitUntil: "networkidle0",
         timeout: 30000,
@@ -149,6 +164,12 @@ async function main() {
       // give React a beat to settle any post-mount effects
       await new Promise((r) => setTimeout(r, 250));
       let html = await page.content();
+      // Strip any gtag-injected loader that still reached the DOM, so the
+      // saved page keeps only the one hand-written tag from index.html.
+      html = html.replace(
+        /<script[^>]*src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=[^"]*(?:&amp;|&)[^"]*"[^>]*><\/script>/gi,
+        ""
+      );
       html = "<!DOCTYPE html>\n" + html.replace(/^<!DOCTYPE html>/i, "").trim();
 
       const outDir = route === "/" ? DIST : join(DIST, route);
