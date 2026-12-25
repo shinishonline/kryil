@@ -32,6 +32,12 @@
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://www.kryil.com/" />
+    <!-- GitHub Pages cannot send response headers. These two are the only
+         security headers a browser honours from a meta tag; the rest (HSTS,
+         X-Frame-Options, X-Content-Type-Options, Permissions-Policy) are
+         header-only and wait on public/_headers + Cloudflare. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
 
     <!-- Hreflang for International SEO -->
     <link rel="alternate" hreflang="en" href="https://www.kryil.com/" />
