@@ -70,13 +70,7 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      // Google Signals / ad personalisation are disabled: they beacon to
-      // doubleclick.net and google.co.in/ads, which would mean widening the
-      // CSP to ad domains and collecting data a DPDP notice has to cover.
-      gtag('config', 'G-Q59E8C18DM', {
-        allow_google_signals: false,
-        allow_ad_personalization_signals: false
-      });
+      gtag('config', 'G-Q59E8C18DM');
     </script>
 
     <!-- Additional SEO Meta Tags -->
