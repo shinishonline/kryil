@@ -396,12 +396,16 @@ const sections: Section[] = [
         <div className="bg-white/5 p-6 border border-white/10">
           <h3 className="text-lg font-bold text-white mb-4">Kryil Infotech Private Limited</h3>
           <div className="space-y-3 text-white/70">
-            <p>RK No 224, Old Madras Road, Doorvaninagar, Bangalore North</p>
-            <p>Bangalore, Karnataka - 560016, India</p>
+            <p>Unit No. PMA-BHVO-1123-2281, Phoenix Asia Tower 2, Hebbal</p>
+            <p>Byatarayanapura Village, Yelahanka Hobli, Bengaluru, Karnataka - 560092, India</p>
+            <p>
+              <span className="text-white/50">GSTIN:</span>{' '}
+              29AALCK7555L1ZO
+            </p>
             <p className="mt-4">
               <span className="text-white/50">Email:</span>{' '}
-              <a href="mailto:info@kryil.com" className="text-white font-medium hover:underline">
-                info@kryil.com
+              <a href="mailto:connect@kryil.com" className="text-white font-medium hover:underline">
+                connect@kryil.com
               </a>
             </p>
           </div>

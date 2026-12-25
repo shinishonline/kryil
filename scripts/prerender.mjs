@@ -52,7 +52,7 @@ const ROUTES = [
 // Built from the same ROUTES the prerenderer walks, because the hand-written
 // public/sitemap.xml drifted: it omitted the three /services pages that carry
 // the most commercial intent and left 11 entries on a January lastmod.
-const SITE = "https://kryil.com";
+const SITE = "https://www.kryil.com";
 
 function priorityFor(route) {
   if (route === "/") return "1.0";

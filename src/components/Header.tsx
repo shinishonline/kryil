@@ -675,8 +675,8 @@ export default function Header() {
 
           {/* Contact Info */}
           <div className="mt-8 pt-8 border-t border-white/5">
-            <a href="mailto:info@kryil.com" className="block font-['Lato'] text-[0.85rem] text-white/40 hover:text-[#dff140] transition-colors">
-              info@kryil.com
+            <a href="mailto:connect@kryil.com" className="block font-['Lato'] text-[0.85rem] text-white/40 hover:text-[#dff140] transition-colors">
+              connect@kryil.com
             </a>
             <a href="tel:+918089090365" className="block font-['Lato'] text-[0.85rem] text-white/40 hover:text-[#dff140] transition-colors mt-2">
               +91-8089090365

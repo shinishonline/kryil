@@ -82,7 +82,7 @@ export default function BlogPost() {
         title: post.title,
         excerpt: post.excerpt,
         image: post.image,
-        url: `https://kryil.com/blog/${post.slug}`,
+        url: `https://www.kryil.com/blog/${post.slug}`,
       });
 
       // Add Article schema for SEO
@@ -103,21 +103,21 @@ export default function BlogPost() {
           "name": post.author,
           // An author needs a resolvable identity or the Person is just a
           // string with a type on it; /about is where these will live.
-          "url": "https://kryil.com/about"
+          "url": "https://www.kryil.com/about"
         },
         "publisher": {
           "@type": "Organization",
           "name": "KRYIL Infotech",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://kryil.com/brand/Kryil-Logo-Full-Color.png"
+            "url": "https://www.kryil.com/brand/Kryil-Logo-Full-Color.png"
           }
         },
         "datePublished": post.date,
         "dateModified": post.date,
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": `https://kryil.com/blog/${post.slug}`
+          "@id": `https://www.kryil.com/blog/${post.slug}`
         },
         "keywords": post.tags.join(', '),
         "articleSection": post.category
@@ -134,10 +134,10 @@ export default function BlogPost() {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kryil.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kryil.com/blog" },
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.kryil.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.kryil.com/blog" },
           { "@type": "ListItem", "position": 3, "name": post.title,
-            "item": `https://kryil.com/blog/${post.slug}` },
+            "item": `https://www.kryil.com/blog/${post.slug}` },
         ],
       });
       document.head.appendChild(crumb);
@@ -471,7 +471,7 @@ export default function BlogPost() {
               <p className="text-white/40 text-sm font-['Lato']">Share this article</p>
               <div className="flex gap-3">
                 <a
-                  href={`https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(`https://kryil.com/blog/${post.slug}`)}&title=${encodeURIComponent(post.title)}`}
+                  href={`https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(`https://www.kryil.com/blog/${post.slug}`)}&title=${encodeURIComponent(post.title)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 bg-white/5 flex items-center justify-center hover:bg-[#0077b5] text-white/50 hover:text-white transition-all"
@@ -482,7 +482,7 @@ export default function BlogPost() {
                 </a>
                 <a
                   aria-label="Share by email"
-                  href={`mailto:?subject=${encodeURIComponent(post.title)}&body=${encodeURIComponent(`Read: https://kryil.com/blog/${post.slug}`)}`}
+                  href={`mailto:?subject=${encodeURIComponent(post.title)}&body=${encodeURIComponent(`Read: https://www.kryil.com/blog/${post.slug}`)}`}
                   className="w-10 h-10 bg-white/5 flex items-center justify-center hover:bg-white text-white/50 hover:text-black transition-all"
                 >
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -583,7 +583,7 @@ export default function BlogPost() {
 
               <div className="flex flex-col gap-4">
                 <a
-                  href="mailto:info@kryil.com"
+                  href="mailto:connect@kryil.com"
                   className="group flex items-center gap-4 p-6 bg-[#fafafa] border border-black/10 hover:border-black/20 hover:shadow-lg transition-all duration-300"
                 >
                   <div className="w-14 h-14 bg-black/5 flex items-center justify-center group-hover:bg-black group-hover:text-white transition-all">
@@ -594,7 +594,7 @@ export default function BlogPost() {
                   </div>
                   <div>
                     <p className="text-sm text-black/40 font-['Lato'] mb-1">Email</p>
-                    <p className="text-black font-semibold font-['Lato']">info@kryil.com</p>
+                    <p className="text-black font-semibold font-['Lato']">connect@kryil.com</p>
                   </div>
                 </a>
 

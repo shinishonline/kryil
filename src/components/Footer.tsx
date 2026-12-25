@@ -93,12 +93,12 @@ export default function Footer() {
               </h2>
               <ul style={{ display: "flex", flexDirection: "column", gap: 4 }}>
                 <li>
-                  <a href="mailto:info@kryil.com" className="text-sm text-white/60 hover:text-white transition-colors flex items-center gap-2" style={{ padding: "4px 0" }}>
+                  <a href="mailto:connect@kryil.com" className="text-sm text-white/60 hover:text-white transition-colors flex items-center gap-2" style={{ padding: "4px 0" }}>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
                       <path d="M22 6l-10 7L2 6"/>
                     </svg>
-                    info@kryil.com
+                    connect@kryil.com
                   </a>
                 </li>
                 <li>

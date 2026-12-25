@@ -8,8 +8,8 @@ const socialLinks = [
 const contactDetails = [
   {
     label: 'Email',
-    value: 'info@kryil.com',
-    href: 'mailto:info@kryil.com',
+    value: 'connect@kryil.com',
+    href: 'mailto:connect@kryil.com',
     icon: (
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
         <rect x="2" y="4" width="20" height="16" rx="2" />
@@ -65,7 +65,7 @@ export default function Contact() {
     const { name, email, company, message } = formData;
     const subject = `Contact form submission from ${name}`;
     const body = `Name: ${name}\nEmail: ${email}\nCompany: ${company}\n\nMessage:\n${message}`;
-    const mailtoLink = `mailto:info@kryil.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailtoLink = `mailto:connect@kryil.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     window.location.href = mailtoLink;
     setFormData({ name: '', email: '', company: '', message: '' });
   };
@@ -291,11 +291,13 @@ export default function Contact() {
                       Location
                     </span>
                     <span className="block font-['Lato'] text-[0.95rem] text-white/85 leading-[1.7]">
-                      RK No 224, Old Madras Road
+                      Unit No. PMA-BHVO-1123-2281
                       <br />
-                      Doorvaninagar, Bangalore North &ndash; 560016
+                      Phoenix Asia Tower 2, Hebbal
                       <br />
-                      Karnataka, India
+                      Byatarayanapura Village, Yelahanka Hobli
+                      <br />
+                      Bengaluru, Karnataka &ndash; 560092, India
                     </span>
                   </span>
                 </div>

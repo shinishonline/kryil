@@ -6,14 +6,14 @@
 // Usage:  node scripts/submit-indexnow.mjs
 // Run it after `npm run deploy` publishes a new build to gh-pages.
 //
-// The key is published at https://kryil.com/<key>.txt (via public/, copied
+// The key is published at https://www.kryil.com/<key>.txt (via public/, copied
 // into dist/ by the Vite build), which is how IndexNow verifies ownership.
 
 import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const HOST = "kryil.com";
+const HOST = "www.kryil.com";
 const KEY = "060e564583ecf47ffc26b5d70ff2c8a1";
 
 // Read the sitemap we just built, not the live one. `npm run deploy` runs this

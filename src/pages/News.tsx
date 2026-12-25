@@ -351,7 +351,7 @@ export default function News() {
                 </div>
                 <div className="flex flex-col gap-4">
                   <a
-                    href="mailto:info@kryil.com"
+                    href="mailto:connect@kryil.com"
                     className="group flex items-center k-row-pad gap-4 bg-white/[0.03] border border-white/10 hover:border-white/25 hover:shadow-lg transition-all duration-300"
                   >
                     <div className="w-14 h-14 bg-black/5 flex items-center justify-center group-hover:bg-black group-hover:text-white transition-all">
@@ -362,7 +362,7 @@ export default function News() {
                     </div>
                     <div>
                       <p className="text-sm text-white/40 font-['Lato'] mb-1">Email</p>
-                      <p className="text-white font-semibold font-['Lato']">info@kryil.com</p>
+                      <p className="text-white font-semibold font-['Lato']">connect@kryil.com</p>
                     </div>
                     <svg className="w-5 h-5 text-white/35 ml-auto group-hover:translate-x-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

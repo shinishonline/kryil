@@ -253,9 +253,9 @@ export default function NextDOOH() {
         "name": "NextDOOH",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Android, Android TV, webOS, Tizen, BrightSign, Windows, Linux",
-        "url": "https://kryil.com/products/nextdooh",
+        "url": "https://www.kryil.com/products/nextdooh",
         "publisher": { "@type": "Organization", "name": "Kryil Infotech Private Limited",
-          "url": "https://kryil.com/" },
+          "url": "https://www.kryil.com/" },
       },
       {
         "@context": "https://schema.org",

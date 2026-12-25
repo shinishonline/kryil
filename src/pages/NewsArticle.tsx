@@ -52,7 +52,7 @@ export default function NewsArticle() {
         title: article.title,
         excerpt: article.excerpt,
         image: article.image,
-        url: `https://kryil.com/news/${article.slug}`,
+        url: `https://www.kryil.com/news/${article.slug}`,
       });
 
       // Add NewsArticle schema for SEO
@@ -77,14 +77,14 @@ export default function NewsArticle() {
           "name": "KRYIL Infotech",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://kryil.com/brand/Kryil-Logo-Full-Color.png"
+            "url": "https://www.kryil.com/brand/Kryil-Logo-Full-Color.png"
           }
         },
         "datePublished": article.date,
         "dateModified": article.date,
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": `https://kryil.com/news/${article.slug}`
+          "@id": `https://www.kryil.com/news/${article.slug}`
         },
         "articleSection": article.type
       });
@@ -362,7 +362,7 @@ export default function NewsArticle() {
               <p className="text-white/40 text-sm font-['Lato']">Share this article</p>
               <div className="flex gap-3">
                 <a
-                  href={`https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(`https://kryil.com/news/${article.slug}`)}&title=${encodeURIComponent(article.title)}`}
+                  href={`https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(`https://www.kryil.com/news/${article.slug}`)}&title=${encodeURIComponent(article.title)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 bg-white/5 flex items-center justify-center hover:bg-[#0077b5] text-white/50 hover:text-white transition-all"
@@ -373,7 +373,7 @@ export default function NewsArticle() {
                 </a>
                 <a
                   aria-label="Share by email"
-                  href={`mailto:?subject=${encodeURIComponent(article.title)}&body=${encodeURIComponent(`Read: https://kryil.com/news/${article.slug}`)}`}
+                  href={`mailto:?subject=${encodeURIComponent(article.title)}&body=${encodeURIComponent(`Read: https://www.kryil.com/news/${article.slug}`)}`}
                   className="w-10 h-10 bg-white/5 flex items-center justify-center hover:bg-white text-white/50 hover:text-black transition-all"
                 >
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -470,7 +470,7 @@ export default function NewsArticle() {
               </div>
               <div className="flex flex-col gap-4">
                 <a
-                  href="mailto:info@kryil.com"
+                  href="mailto:connect@kryil.com"
                   className="group flex items-center gap-4 p-6 bg-[#fafafa] border border-black/10 hover:border-black/20 hover:shadow-lg transition-all duration-300"
                 >
                   <div className="w-14 h-14 bg-black/5 flex items-center justify-center group-hover:bg-black group-hover:text-white transition-all">
@@ -481,7 +481,7 @@ export default function NewsArticle() {
                   </div>
                   <div>
                     <p className="text-sm text-black/40 font-['Lato'] mb-1">Email</p>
-                    <p className="text-black font-semibold font-['Lato']">info@kryil.com</p>
+                    <p className="text-black font-semibold font-['Lato']">connect@kryil.com</p>
                   </div>
                   <svg className="w-5 h-5 text-black/30 ml-auto group-hover:translate-x-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

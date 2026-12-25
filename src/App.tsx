@@ -78,7 +78,7 @@ const pageSEO: Record<string, PageSEO> = {
     title: 'NextDOOH | Cloud Digital Signage | KRYIL Infotech',
     description: 'NextDOOH is a cloud-based digital signage platform for Android displays. Real-time content sync (<2s), multi-zone layouts, remote device management, and WebSocket-powered control. Manage unlimited screens from anywhere.',
     keywords: 'digital signage software, DOOH platform, digital out of home, Android TV signage, cloud signage, content management system, remote screen control, digital menu boards, retail displays, WebSocket sync, multi-zone layouts, kiosk mode',
-    ogImage: 'https://kryil.com/nextdooh-og.png',
+    ogImage: 'https://www.kryil.com/nextdooh-og.png',
   },
   '/brand': {
     title: 'Our New Logo | Brand Update | KRYIL Infotech',
@@ -153,7 +153,7 @@ function ScrollToHash() {
     // bare path to it, so the canonical must carry the slash or it points at a redirect.
     const canonicalPath =
       location.pathname === '/' ? '/' : location.pathname.replace(/\/?$/, '/');
-    const canonicalUrl = `https://kryil.com${canonicalPath}`;
+    const canonicalUrl = `https://www.kryil.com${canonicalPath}`;
 
     // Update Open Graph tags
     updateMetaTag('og:title', seo.title, true);
@@ -213,8 +213,8 @@ function App() {
             <Route path="/services/automation" element={<InfrastructureAutomation />} />
             <Route path="/services/database" element={<DatabaseServices />} />
             {/* Products */}
-            {/* Avionix is not offered as a product. Redirect keeps indexed URLs
-                alive; src/pages/products/Avionix.tsx is retained but unrouted. */}
+            {/* Avionix was decommissioned as a product. The redirect keeps
+                already-indexed URLs alive; the page itself has been removed. */}
             <Route path="/products/avionix" element={<Navigate to="/" replace />} />
             <Route path="/products/nextdooh" element={<NextDOOH />} />
             {/* Brand */}

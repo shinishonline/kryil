@@ -19,9 +19,9 @@ const knowledgeBase = {
   company: {
     name: 'KRYIL Infotech',
     location: 'Bangalore, India',
-    address: 'RK No 224, Old Madras Road, Doorvaninagar, Bangalore North, Bengaluru, Karnataka 560016',
+    address: 'Unit No. PMA-BHVO-1123-2281, Phoenix Asia Tower 2, Hebbal, Byatarayanapura Village, Yelahanka Hobli, Bengaluru, Karnataka 560092',
     phone: '+91-8089090365',
-    email: 'info@kryil.com',
+    email: 'connect@kryil.com',
     coverage: 'Worldwide',
     about: "KRYIL Infotech builds production AI systems and data platforms for Indian enterprises, deployed inside the customer's own cloud or on-premise infrastructure. We also build our own product, NextDOOH.",
   },
@@ -233,7 +233,7 @@ export default function ChatBot() {
     );
 
     // Open mailto link
-    window.open(`mailto:info@kryil.com?subject=${subject}&body=${body}`, '_blank');
+    window.open(`mailto:connect@kryil.com?subject=${subject}&body=${body}`, '_blank');
 
     // Also log to console for backend integration
     console.log('Lead submitted:', formData);

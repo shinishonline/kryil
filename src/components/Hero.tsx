@@ -3,6 +3,16 @@ import { Link } from "react-router-dom";
 
 const slides = [
   {
+    id: 4,
+    label: "Defense & Aerospace",
+    title: "Powering",
+    titleLine2: "the Future",
+    highlight: "of Defense",
+    description: "Advanced UAV systems, jet propulsion technology, and cutting-edge aerospace solutions for modern defense requirements.",
+    link: "/defense",
+    linkText: "Explore Defense",
+  },
+  {
     id: 1,
     label: "Applied AI",
     title: "Production AI.",
@@ -31,16 +41,6 @@ const slides = [
     description: "NextDOOH keeps Android display fleets in sync in under two seconds across unreliable networks. We built it, we run it, and you can see it working.",
     link: "/products/nextdooh",
     linkText: "See the products",
-  },
-  {
-    id: 4,
-    label: "Defense & Aerospace",
-    title: "Powering",
-    titleLine2: "the Future",
-    highlight: "of Defense",
-    description: "Advanced UAV systems, jet propulsion technology, and cutting-edge aerospace solutions for modern defense requirements.",
-    link: "/defense",
-    linkText: "Explore Defense",
   },
 ];
 // Animated Icons for each slide
@@ -560,10 +560,10 @@ export default function Hero() {
                   <div className="absolute inset-8 flex items-center justify-center">
                     {slides.map((s, index) => (
                         <div key={s.id} className={`absolute inset-0 transition-all duration-700 ${index === currentSlide ? 'opacity-100 scale-100' : 'opacity-0 scale-90'}`}>
-                            {index === 0 && <EnterpriseIcon />}
-                            {index === 1 && <ProfessionalIcon />}
-                            {index === 2 && <ProductsIcon />}
-                            {index === 3 && <DefenseIcon />}
+                            {s.id === 1 && <EnterpriseIcon />}
+                            {s.id === 2 && <ProfessionalIcon />}
+                            {s.id === 3 && <ProductsIcon />}
+                            {s.id === 4 && <DefenseIcon />}
                         </div>
                     ))}
                   </div>
