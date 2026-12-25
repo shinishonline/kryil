@@ -1,5 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
@@ -103,6 +103,12 @@ const pageSEO: Record<string, PageSEO> = {
   },
 };
 
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
 // Helper to update or create meta tag
 function updateMetaTag(name: string, content: string, property?: boolean) {
   const attribute = property ? 'property' : 'name';
@@ -129,6 +135,9 @@ function updateCanonical(url: string) {
 // Component to handle hash scroll navigation and page SEO
 function ScrollToHash() {
   const location = useLocation();
+  // gtag('config') sends the first page_view itself; this guards against
+  // counting the landing page twice.
+  const isFirstRender = useRef(true);
 
   useEffect(() => {
     // Get SEO data for current route
@@ -182,6 +191,30 @@ function ScrollToHash() {
           element.scrollIntoView({ behavior: 'smooth' });
         }, 100);
       }
+    }
+
+    // GA4 counts one page_view per document load, so in a router app every
+    // navigation after the first went unrecorded: a visitor reading five
+    // pages registered as one. Fire it here, after the title and canonical
+    // are set, so the hit carries the new page's details rather than the
+    // previous one's.
+    //
+    // The first run is skipped: gtag('config') already sent that page_view,
+    // and sending again would double-count every landing page.
+    //
+    // page_location uses the canonical URL, not window.location.href, because
+    // the router pushes '/defense' while the site serves '/defense/'. Without
+    // this the two would appear as separate pages in every report.
+    //
+    // No send_to: the event reaches every configured property.
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+    } else if (typeof window.gtag === 'function') {
+      window.gtag('event', 'page_view', {
+        page_title: seo.title,
+        page_location: canonicalUrl,
+        page_path: canonicalPath,
+      });
     }
   }, [location]);
 

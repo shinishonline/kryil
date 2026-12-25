@@ -1,10 +1,16 @@
-# Response headers for Cloudflare Pages. This file is INERT on GitHub Pages,
-# which allows no custom headers; it takes effect only once the site is served
-# from Cloudflare Pages. See docs for the nameserver migration this depends on.
+# Response headers for Cloudflare Pages. INERT on GitHub Pages, which allows no
+# custom headers; these take effect only once the site is served from a CDN.
+#
+# The page's main Content-Security-Policy is NOT here. It is generated per file
+# by scripts/csp-hashes.mjs and delivered in a <meta> tag, because script-src
+# carries a SHA-256 hash of each page's own inline scripts and a single shared
+# header cannot. The only CSP directive below is frame-ancestors, which browsers
+# ignore in a meta tag and which therefore has to arrive as a header.
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Frame-Options: SAMEORIGIN
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://www.google-analytics.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: frame-ancestors 'self'
+  Cross-Origin-Opener-Policy: same-origin
