@@ -31,6 +31,12 @@
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://www.kryil.com/services/enterprise-solutions/">
+    <!-- GitHub Pages cannot send response headers. These two are the only
+         security headers a browser honours from a meta tag; the rest (HSTS,
+         X-Frame-Options, X-Content-Type-Options, Permissions-Policy) are
+         header-only and wait on public/_headers + Cloudflare. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://www.google-analytics.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 
     <!-- Hreflang for International SEO -->
     <link rel="alternate" hreflang="en" href="https://www.kryil.com/">
@@ -56,6 +62,15 @@
     <meta name="twitter:description" content="Custom enterprise applications built and run by the team that designs them: API and service architecture, integration with the systems you already run, and the data model underneath. Deployed in your cloud or ours.">
     <meta name="twitter:image" content="https://www.kryil.com/og-image.png">
     <meta name="twitter:image:alt" content="KRYIL Infotech Logo">
+
+    <!-- Google tag (gtag.js) — GA4 G-Q59E8C18DM -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-Q59E8C18DM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-Q59E8C18DM');
+    </script>
 
     <!-- Additional SEO Meta Tags -->
     <meta name="theme-color" content="#000000">
