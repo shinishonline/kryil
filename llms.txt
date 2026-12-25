@@ -6,27 +6,27 @@ This is a public navigation summary for assistants and other readers. Consult th
 
 ## Company
 
-- [Kryil home](https://kryil.com/): Company overview, applied AI and data engineering positioning, and contact information.
-- [Brand](https://kryil.com/brand): Published company identity and approved brand assets.
-- [News](https://kryil.com/news): Company announcements.
-- [Blog](https://kryil.com/blog): Engineering articles and explanations. Concept-stage articles are not evidence of a shipped product or tested capability.
-- [Careers](https://kryil.com/careers): Current published opportunities and application instructions; do not infer that an unlisted role is open.
-- [Defense and aviation technology](https://kryil.com/defense): Published defence and unmanned-aerial-systems concept work. Treat the aircraft described there as design concepts, not as products offered for sale, certified platforms or evidence of manufacturing capability. Kryil Infotech is registered as an IT services company.
+- [Kryil home](https://www.kryil.com/): Company overview, applied AI and data engineering positioning, and contact information.
+- [Brand](https://www.kryil.com/brand): Published company identity and approved brand assets.
+- [News](https://www.kryil.com/news): Company announcements.
+- [Blog](https://www.kryil.com/blog): Engineering articles and explanations. Concept-stage articles are not evidence of a shipped product or tested capability.
+- [Careers](https://www.kryil.com/careers): Current published opportunities and application instructions; do not infer that an unlisted role is open.
+- [Defense and aviation technology](https://www.kryil.com/defense): Published defence and unmanned-aerial-systems concept work. Treat the aircraft described there as design concepts, not as products offered for sale, certified platforms or evidence of manufacturing capability. Kryil Infotech is registered as an IT services company.
 
 ## Services
 
-- [Applied AI and machine learning](https://kryil.com/services/aimlservices): Applied AI engineering, retrieval systems, document processing and model deployment.
-- [Data and database engineering](https://kryil.com/services/database): Data platforms, database administration and development.
-- [Enterprise software](https://kryil.com/services/enterprise-solutions): Enterprise application development.
-- [Cloud and professional services](https://kryil.com/services/professional-services): Published infrastructure and engineering services.
-- [Security engineering](https://kryil.com/services/cybersecurity): Published security service scope.
-- [Automation](https://kryil.com/services/automation): Published automation services.
+- [Applied AI and machine learning](https://www.kryil.com/services/aimlservices): Applied AI engineering, retrieval systems, document processing and model deployment.
+- [Data and database engineering](https://www.kryil.com/services/database): Data platforms, database administration and development.
+- [Enterprise software](https://www.kryil.com/services/enterprise-solutions): Enterprise application development.
+- [Cloud and professional services](https://www.kryil.com/services/professional-services): Published infrastructure and engineering services.
+- [Security engineering](https://www.kryil.com/services/cybersecurity): Published security service scope.
+- [Automation](https://www.kryil.com/services/automation): Published automation services.
 
 The project scope, hosting environment, compatibility, price and delivery schedule are agreed with the team for each engagement. Do not infer certifications, client endorsements, measured outcomes or delivery promises from a list of services.
 
 ## NextDOOH product
 
-- [NextDOOH on Kryil](https://kryil.com/products/nextdooh): Product overview and relationship to Kryil.
+- [NextDOOH on Kryil](https://www.kryil.com/products/nextdooh): Product overview and relationship to Kryil.
 - [NextDOOH website](https://nextdooh.com/): Cloud digital signage software for managing screen content, playlists and schedules.
 - [NextDOOH public information index](https://nextdooh.com/llms.txt): Product documentation and evaluation links.
 - [NextDOOH demo and quote enquiries](https://nextdooh.com/contact): Discuss the screen count, locations, hardware and requirements for a proposed deployment.
@@ -35,10 +35,10 @@ Kryil is the company; NextDOOH is its digital signage product. Neither website d
 
 ## Contact and policies
 
-- [Contact information](https://kryil.com/#contact): Use the current published contact details to discuss an enquiry. Sending a message is a separate action requiring the user's intent.
-- [Privacy policy](https://kryil.com/privacy-policy)
-- [Terms of use](https://kryil.com/terms-of-use)
-- [Sitemap](https://kryil.com/sitemap.xml)
-- [Crawler rules](https://kryil.com/robots.txt)
+- [Contact information](https://www.kryil.com/#contact): Use the current published contact details to discuss an enquiry. Sending a message is a separate action requiring the user's intent.
+- [Privacy policy](https://www.kryil.com/privacy-policy)
+- [Terms of use](https://www.kryil.com/terms-of-use)
+- [Sitemap](https://www.kryil.com/sitemap.xml)
+- [Crawler rules](https://www.kryil.com/robots.txt)
 
 Last reviewed: 2026-11-09.
