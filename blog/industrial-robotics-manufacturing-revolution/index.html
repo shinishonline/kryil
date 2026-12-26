@@ -41,7 +41,7 @@
          security headers a browser honours from a meta tag; the rest (HSTS,
          X-Frame-Options, X-Content-Type-Options, Permissions-Policy) are
          header-only and wait on public/_headers + Cloudflare. -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com 'sha256-VjWsKb6a3e5g9bGg4USTfCBmc4ju0sI1N9/QMXpJ8Qo=' 'sha256-Bdtp+H/CCRplMORFPiNXtQ7i9LuscWXjCtLhRpq+gEw=' 'sha256-lezBOPuKIwsW2RCIcqXqfGD7TWloNR2FN3iZirz/Dpw=' 'sha256-yMNN9xF8mahT2blbLShTsDk3BuGjM7odfZnmK9rLAVk=' 'sha256-C0GHxiuRsLy5yovStbgJzZC5I6eMNUZUIYdjkFYwAyY=' 'sha256-LxExBWvUaxNHeRCejerxuOt2r0hddcKav/CEqNdQDhI=' 'sha256-D20VTMZ2pua14SBVhHN6iVEPwm+GWdP99+F/og1mImw=' 'sha256-aLcuiznGAFhna9I0z9zgWbsFMDPN4Mcyytjs7cV9LTg=' 'sha256-nYDImdRcGd/f3xxLJ/ra0e4lVA6RZy97QJ6PWc7WbR8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://www.google-analytics.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com; manifest-src 'self'; base-uri 'self'; form-action 'self'; frame-src 'none'; object-src 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com 'sha256-zXG8frv8LXo44tktv9HemAx2cMZ6iyaP1UBOFRQmmiY=' 'sha256-Bdtp+H/CCRplMORFPiNXtQ7i9LuscWXjCtLhRpq+gEw=' 'sha256-lezBOPuKIwsW2RCIcqXqfGD7TWloNR2FN3iZirz/Dpw=' 'sha256-yMNN9xF8mahT2blbLShTsDk3BuGjM7odfZnmK9rLAVk=' 'sha256-C0GHxiuRsLy5yovStbgJzZC5I6eMNUZUIYdjkFYwAyY=' 'sha256-LxExBWvUaxNHeRCejerxuOt2r0hddcKav/CEqNdQDhI=' 'sha256-D20VTMZ2pua14SBVhHN6iVEPwm+GWdP99+F/og1mImw=' 'sha256-aLcuiznGAFhna9I0z9zgWbsFMDPN4Mcyytjs7cV9LTg=' 'sha256-nYDImdRcGd/f3xxLJ/ra0e4lVA6RZy97QJ6PWc7WbR8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://www.google-analytics.com https://*.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com; manifest-src 'self'; base-uri 'self'; form-action 'self'; frame-src 'none'; object-src 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
 
     <!-- Hreflang for International SEO -->
@@ -70,18 +70,13 @@
     <meta name="twitter:image:alt" content="KRYIL Infotech Logo">
 
     <!-- Google tag (gtag.js) — GA4 -->
-    <!-- Reports to two properties. G-P9YFJB0T7L is the Kryil account's own
-         property. G-Q59E8C18DM was the ID previously supplied for the
-         www.kryil.com stream and sits in an account we cannot see; it stays
-         until its owner is traced, so no history is interrupted. Drop that
-         second config line once it is resolved. -->
+    <!-- Reports to the Kryil account's own GA4 property. -->
     <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-P9YFJB0T7L"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-P9YFJB0T7L');
-      gtag('config', 'G-Q59E8C18DM');
     </script>
 
     <!-- Additional SEO Meta Tags -->
