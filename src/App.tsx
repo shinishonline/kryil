@@ -1,27 +1,31 @@
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, lazy, Suspense } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
-import Careers from './pages/Careers';
-import EnterpriseSolutions from './pages/services/EnterpriseSolutions';
-import ProfessionalServices from './pages/services/ProfessionalServices';
-import Cybersecurity from './pages/services/Cybersecurity';
-import InfrastructureAutomation from './pages/services/InfrastructureAutomation';
-import DatabaseServices from './pages/services/DatabaseServices';
-import AIMLServices from './pages/services/AIMLServices';
-import NextDOOH from './pages/products/NextDOOH';
-import Defense from './pages/Defense';
-import PrivacyPolicy from './pages/legal/PrivacyPolicy';
-import TermsOfUse from './pages/legal/TermsOfUse';
-import AntiSlaveryPolicy from './pages/legal/AntiSlaveryPolicy';
-import CarbonReductionPlan from './pages/legal/CarbonReductionPlan';
-import BrandRefresh from './pages/BrandRefresh';
-import Blog from './pages/Blog';
-import BlogPost from './pages/BlogPost';
-import News from './pages/News';
-import NewsArticle from './pages/NewsArticle';
-import ChatBot from './components/ChatBot';
+
+// Route components load on demand. The initial bundle was one 650 kB chunk,
+// which is what Total Blocking Time was spent parsing. Home, Header and
+// Footer stay eager so first paint is unchanged.
+const Careers = lazy(() => import('./pages/Careers'));
+const EnterpriseSolutions = lazy(() => import('./pages/services/EnterpriseSolutions'));
+const ProfessionalServices = lazy(() => import('./pages/services/ProfessionalServices'));
+const Cybersecurity = lazy(() => import('./pages/services/Cybersecurity'));
+const InfrastructureAutomation = lazy(() => import('./pages/services/InfrastructureAutomation'));
+const DatabaseServices = lazy(() => import('./pages/services/DatabaseServices'));
+const AIMLServices = lazy(() => import('./pages/services/AIMLServices'));
+const NextDOOH = lazy(() => import('./pages/products/NextDOOH'));
+const Defense = lazy(() => import('./pages/Defense'));
+const PrivacyPolicy = lazy(() => import('./pages/legal/PrivacyPolicy'));
+const TermsOfUse = lazy(() => import('./pages/legal/TermsOfUse'));
+const AntiSlaveryPolicy = lazy(() => import('./pages/legal/AntiSlaveryPolicy'));
+const CarbonReductionPlan = lazy(() => import('./pages/legal/CarbonReductionPlan'));
+const BrandRefresh = lazy(() => import('./pages/BrandRefresh'));
+const Blog = lazy(() => import('./pages/Blog'));
+const BlogPost = lazy(() => import('./pages/BlogPost'));
+const News = lazy(() => import('./pages/News'));
+const NewsArticle = lazy(() => import('./pages/NewsArticle'));
+const ChatBot = lazy(() => import('./components/ChatBot'));
 
 // Page SEO data
 interface PageSEO {
@@ -73,6 +77,11 @@ const pageSEO: Record<string, PageSEO> = {
     title: 'Private LLM Deployment & Applied AI | KRYIL Infotech',
     description: 'Applied AI engineering deployed inside your own cloud or on your own hardware: private and on-premise LLM deployment, retrieval over internal documents, document extraction, and computer-vision inspection. Built for DPDP-era data boundaries.',
     keywords: 'private LLM deployment, on-premise LLM, LLM in VPC, self-hosted LLM India, RAG retrieval system, document extraction, applied AI engineering, DPDP compliant AI',
+  },
+  '/defense': {
+    title: 'Defense & Aerospace | UAV Systems | KRYIL Infotech',
+    description: 'KRYIL Infotech defense and aerospace work: UAV systems for surveillance and reconnaissance, jet propulsion technology, and AI-coordinated autonomy for modern defense requirements.',
+    keywords: 'defense technology India, UAV systems, unmanned aerial vehicles, aerospace engineering, surveillance drones, reconnaissance systems, jet propulsion, drone autonomy, AI defense systems',
   },
   '/products/nextdooh': {
     title: 'NextDOOH | Cloud Digital Signage | KRYIL Infotech',
@@ -235,6 +244,10 @@ function App() {
       <div className="min-h-screen bg-[#f1f0ea]">
         <Header />
         <main id="main-content" className="pt-24">
+          {/* min-h reserves the viewport while a route chunk loads, so
+              code-splitting does not introduce layout shift. CLS is 0
+              today and must stay there. */}
+          <Suspense fallback={<div className="min-h-screen bg-[#f1f0ea]" />}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/careers" element={<Careers />} />
@@ -263,9 +276,12 @@ function App() {
             <Route path="/anti-slavery-policy" element={<AntiSlaveryPolicy />} />
                         <Route path="/carbon-reduction-plan" element={<CarbonReductionPlan />} />
           </Routes>
+          </Suspense>
         </main>
         <Footer />
-        <ChatBot />
+        <Suspense fallback={null}>
+          <ChatBot />
+        </Suspense>
       </div>
     </Router>
   );

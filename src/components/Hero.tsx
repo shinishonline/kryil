@@ -219,6 +219,13 @@ const ProductsIcon = () => (
 export default function Hero() {
   const [isVisible, setIsVisible] = useState(false);
   const [currentSlide, setCurrentSlide] = useState(0);
+  // The carousel does not auto-advance until the visitor interacts.
+  // Rotating on a timer made each new slide a fresh Largest Contentful
+  // Paint candidate: the real paint happens at ~0.9s, but slide 2's text
+  // block is bigger than slide 1's, so at 7s LCP was reset to ~8.6s.
+  // Waiting for input also satisfies WCAG 2.2.2, which requires moving
+  // content to be pausable. Arrows and dots work from the start.
+  const [hasInteracted, setHasInteracted] = useState(false);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
   const lastScrollY = useRef(0);
@@ -240,7 +247,11 @@ export default function Hero() {
 
   useEffect(() => {
     const timer = setTimeout(() => setIsVisible(true), 100);
-    const interval = setInterval(nextSlide, 7000);
+    const reduceMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const interval =
+      hasInteracted && !reduceMotion ? setInterval(nextSlide, 7000) : undefined;
 
     let ticking = false;
     const handleScroll = () => {
@@ -259,12 +270,24 @@ export default function Hero() {
 
     window.addEventListener('scroll', handleScroll, { passive: true });
 
+    // First real input starts the rotation. Scroll is excluded on purpose:
+    // it does not finalise LCP, so rotating on scroll would reset the metric
+    // exactly as the plain timer did.
+    const start = () => setHasInteracted(true);
+    const opts = { once: true, passive: true } as const;
+    window.addEventListener('pointerdown', start, opts);
+    window.addEventListener('keydown', start, opts);
+    window.addEventListener('touchstart', start, opts);
+
     return () => {
       clearTimeout(timer);
       clearInterval(interval);
       window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('pointerdown', start);
+      window.removeEventListener('keydown', start);
+      window.removeEventListener('touchstart', start);
     };
-  }, [nextSlide]);
+  }, [nextSlide, hasInteracted]);
 
   const jetTranslateY = scrollProgress * 85;
   const trailHeight = 10 + scrollProgress * 40;
