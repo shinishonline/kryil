@@ -123,7 +123,11 @@ const capabilities = [
 function MissionSection() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const text = 'Empowering defense forces with autonomous systems that redefine the boundaries of modern warfare';
-  const chars = text.split('');
+  // Grouped by word, not by character. Every character used to be its own
+  // inline-block, which makes each one a wrap opportunity, so the browser
+  // broke lines in the middle of words. Each word is now a nowrap group and
+  // the line can only break at a space.
+  const words = text.split(' ');
 
   const getTransform = (index: number) => {
     if (hoveredIndex === null) return 'translateY(0px)';
@@ -148,18 +152,38 @@ function MissionSection() {
           <span className="inline-block px-6 py-2.5 bg-black text-white font-['Lato'] text-[0.7rem] uppercase tracking-[0.15em] font-medium mb-8">
             Our Mission
           </span>
-          <h2 className="heading-section text-black max-w-5xl">
-            {chars.map((char, index) => (
-              <span
-                key={index}
-                className="inline-block transition-transform duration-300 ease-out cursor-default"
-                style={{ transform: getTransform(index) }}
-                onMouseEnter={() => setHoveredIndex(index)}
-                onMouseLeave={() => setHoveredIndex(null)}
-              >
-                {char === ' ' ? '\u00A0' : char}
-              </span>
-            ))}
+          {/* text-wrap: balance evens the line lengths out. A hard <br/> cannot:
+              at this font size each half of the sentence needs ~2100px and the
+              container is 1024px, so forcing one break just orphans a word. */}
+          <h2 className="heading-section text-black max-w-5xl" style={{ textWrap: 'balance' }}>
+            {(() => {
+              let charIndex = 0;
+              return words.map((word, wordIndex) => {
+                const letters = word.split('').map((char) => {
+                  const index = charIndex++;
+                  return (
+                    <span
+                      key={index}
+                      className="inline-block transition-transform duration-300 ease-out cursor-default"
+                      style={{ transform: getTransform(index) }}
+                      onMouseEnter={() => setHoveredIndex(index)}
+                      onMouseLeave={() => setHoveredIndex(null)}
+                    >
+                      {char}
+                    </span>
+                  );
+                });
+                const isLast = wordIndex === words.length - 1;
+                // the space keeps its slot in the index so the wave stays even
+                if (!isLast) charIndex++;
+                return (
+                  <span key={`w${wordIndex}`}>
+                    <span className="inline-block whitespace-nowrap">{letters}</span>
+                    {isLast ? null : ' '}
+                  </span>
+                );
+              });
+            })()}
           </h2>
         </div>
       </div>

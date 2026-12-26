@@ -149,9 +149,15 @@ function ScrollToHash() {
   const isFirstRender = useRef(true);
 
   useEffect(() => {
-    // Get SEO data for current route
-    const basePath = location.pathname.split('/').slice(0, 3).join('/');
-    const seo = pageSEO[location.pathname] || pageSEO[basePath] || {
+    // Get SEO data for current route.
+    // The site is served at trailing-slash URLs (/defense/), and GitHub Pages
+    // 301s the bare path to them, so location.pathname almost always ends in a
+    // slash. The keys here do not, and basePath kept the slash too, so every
+    // page fell through to the generic fallback and React overwrote the correct
+    // prerendered title a moment after load. Normalise before looking up.
+    const path = location.pathname.replace(/\/+$/, '') || '/';
+    const basePath = path.split('/').slice(0, 3).join('/');
+    const seo = pageSEO[path] || pageSEO[basePath] || {
       title: 'KRYIL Infotech',
       description: 'KRYIL Infotech: applied AI and data engineering for Indian enterprises. Bangalore, India.',
     };
